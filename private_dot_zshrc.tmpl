@@ -86,12 +86,12 @@ alias ...='cd ../..'
 alias ....='cd ../../..'
 alias .....='cd ../../../..'
 alias h='cd ~'
-alias ls="eza=auto=auto --icons"
-alias la="eza=auto --icons -lgha --group-directories-first"
-alias l="eza=auto --icons -lgha --group-directories-first"
-alias ly="eza=auto --icons -lgha --group-directories-first"
-alias lt="eza=auto --icons --tree"
-alias lta="eza=auto --icons --tree -lgha"
+alias ls="eza --icons=auto"
+alias la="eza --icons=auto -lgha --group-directories-first"
+alias l="eza --icons=auto -lgha --group-directories-first"
+alias ly="eza --icons=auto -lgha --group-directories-first"
+alias lt="eza --icons=auto --tree"
+alias lta="eza --icons=auto --tree -lgha"
 alias preview="fzf --preview='bat --color=always --style=numbers --theme OneHalfDark {}' --preview-window=down"
 alias fnvim='nvim $(fzf -m --preview="bat --color=always --style=numbers --theme OneHalfDark {}" --preview-window=down)'
 alias fvim='vim $(fzf -m --preview="bat --color=always --style=numbers --theme OneHalfDark {}" --preview-window=down)'
@@ -115,7 +115,7 @@ else
 fi
 
 # ---------- 通用函数 ----------
-chpwd() { eza=auto --icons -lgha --group-directories-first; }
+chpwd() { eza --icons=auto -lgha --group-directories-first; }
 mkcd() { mkdir -p "$1" && cd "$1"; }
 cpg() { if [ -d "$2" ]; then cp "$1" "$2" && cd "$2" || return; else cp "$1" "$2"; fi }
 mvg() { if [ -d "$2" ]; then mv "$1" "$2" && cd "$2" || return; else mv "$1" "$2"; fi }
